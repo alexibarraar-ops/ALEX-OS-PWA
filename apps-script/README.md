@@ -16,3 +16,8 @@ No ejecutes una nueva instalación. Se lee la pestaña BANDEJA_MOVIMIENTOS de la
 El código público no incluye los valores iniciales personales del HTML original: cuando faltan registros de calma o deuda se muestra «Sin registrar» en vez de una estimación fija. Los registros guardados no cambian.
 
 Si hubiera un problema, restaurá el HTML original o seleccioná la versión anterior de la implementación. El lanzador y la base siguen intactos.
+
+
+## ALEX OS 1.2 — Control de dinero
+Registrar los saldos reales antes de operar, comparar con la apertura esperada y asignar los movimientos pendientes. Las transferencias propias no representan ingresos ni gastos; no hay conexión automática con bancos.
+
